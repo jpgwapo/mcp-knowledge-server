@@ -1,7 +1,7 @@
 # Irrigation System Guide
 
 ## Common Issues
-- Blocked drip lines: Clean filters every 3 months
+- Blocked drip lines: Check filters and follow the maintenance schedule below
 - Low pressure: Check main valve and pump
 - Uneven watering: Inspect emitters for blockages
 
