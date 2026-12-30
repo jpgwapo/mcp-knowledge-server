@@ -27,6 +27,14 @@ The server waits for an MCP client on stdin; it is not an interactive terminal p
 | `search_knowledge` | `query`, e.g. `irrigation` | Matching document contents with filename headings; matching ignores case |
 | `get_document` | `filename`, e.g. `equipment.md` | UTF-8 document contents or a safe error message |
 
+## Try the sample documents
+
+Once your MCP client connects, ask it:
+
+> Search the knowledge base for `ap-2000`. How often should the pump be serviced? Cite the source filename.
+
+The client should call `search_knowledge` with `{"query": "ap-2000"}`. The lowercase query matches `AP-2000` in [equipment.md](knowledge/equipment.md). The expected answer is **every 500 hours**.
+
 ## Document access policy
 
 Only ordinary, non-hidden `.md` and `.txt` files directly inside `knowledge/` are available. Nested paths, absolute paths, traversal, symbolic links, directories, and other file types are rejected. Listing, search, and retrieval use the same policy. Empty searches are rejected; search skips unreadable or invalid UTF-8 files.
